@@ -1,0 +1,14 @@
+C:\Users\Isabe\OneDrive\Documentos\projeto\bin\Debug\net9.0\projeto.exe
+C:\Users\Isabe\OneDrive\Documentos\projeto\bin\Debug\net9.0\projeto.deps.json
+C:\Users\Isabe\OneDrive\Documentos\projeto\bin\Debug\net9.0\projeto.runtimeconfig.json
+C:\Users\Isabe\OneDrive\Documentos\projeto\bin\Debug\net9.0\projeto.dll
+C:\Users\Isabe\OneDrive\Documentos\projeto\bin\Debug\net9.0\projeto.pdb
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.AssemblyInfoInputs.cache
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.AssemblyInfo.cs
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.csproj.CoreCompileInputs.cache
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.dll
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\refint\projeto.dll
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.pdb
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\projeto.genruntimeconfig.cache
+C:\Users\Isabe\OneDrive\Documentos\projeto\obj\Debug\net9.0\ref\projeto.dll
